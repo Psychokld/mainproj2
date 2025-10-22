@@ -1,0 +1,89 @@
+body{
+    margin: 0; padding: 0;
+    background-color: black;
+    color: red;
+}
+
+
+.header{
+    background-color: black;
+    height: 150px;
+    display: flex;
+    align-items: center;
+}
+header{
+    color: red;
+}
+h1{
+    color: red;
+}
+.tablesimgg{
+display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 40px;
+}
+img{
+    width: 350px; height: 340px;
+}
+
+table{
+    background-color: black;
+    color: red;
+}
+.Achievs{
+    background-color: black;
+    color:red;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 170px;
+    font-size: larger;
+    margin: 0;              
+    padding: 20px 0;        
+    border: none;
+}
+table{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.boutmee{
+    background-color: black;
+    color: red;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: large;
+    height: 100px;
+}
+.mail{
+    background-color: black;
+    color: red;
+    height: 150px;
+    margin: 0;              
+    padding: 20px 0;        
+    border: none;
+}
+.fotter{
+    background-color: black;
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    margin: 0;              
+    padding: 20px 0;        
+    border: none;
+}
+.linnk
+a{
+    color: red;
+}
+.giff{
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+}
